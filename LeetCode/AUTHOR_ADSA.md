@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 2 / 65 (3.1%)
+- **Completed:** 3 / 65 (4.6%)
 
 ---
 
@@ -68,7 +68,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 ### 📂 Module  2.2: Parentheses & Bracket Patte
 - [x] [Valid Parentheses](./JavaScript/Easy/20. Valid Parentheses/)
 - [ ] Longest Valid Parentheses
-- [ ] Maximum Nesting Depth of the Parentheses
+- [x] [Maximum Nesting Depth of the Parentheses](./JavaScript/Easy/1737. Maximum Nesting Depth of the Parentheses/)
 - [x] [Remove Outermost Parentheses](./JavaScript/Easy/1078. Remove Outermost Parentheses/)
 - [ ] Score of Parentheses
 - [ ] Minimum Add to Make Parentheses Valid
